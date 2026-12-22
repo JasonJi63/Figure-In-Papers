@@ -89,3 +89,9 @@ Reading it:
 
 If two `.tex` files both look like plausible main files, the script refuses to guess and
 writes `NEEDS MANUAL CHECK` listing the candidates — rerun with `--only` and `--main`.
+
+## License
+
+The script and documentation are available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+This license excludes Anthropic and the other parties defined in Section 2.
+It does not cover third-party papers, figures, or other material processed by the script.
